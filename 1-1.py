@@ -1,9 +1,7 @@
-list = [57, 57, 55, 57, 76, 78, 57, 45, 43, 76, 43, 78, 57, 45, 57, 76, 43, 43, 76]
+from aoc_input import aoc_input
 
 # with open("input1-1.txt", "r") as file:
 #    a = file.read().splitlines()
-
-from aoc_input import aoc_input
 
 
 def count_most(list):
@@ -24,5 +22,6 @@ def count_most(list):
     print(int(data_list[-1][1]) * int(data_list[-2][1]) * int(data_list[-3][1]))
 
 
-a = aoc_input(2026, 1).splitlines()
-count_most(a)
+if __name__ == "__main__":
+    a = aoc_input(2026, 1).splitlines()
+    count_most(a)
