@@ -8,7 +8,7 @@ def calc_distance(sequence: dict, programm: str, starting_position: str = "r") -
     for next_position in programm:
         steps = sequence[next_position] - sequence[current_position]
         if steps <= 0:
-            steps = len(sequence)
+            steps += len(sequence)
         distance += steps
         current_position = next_position
 
