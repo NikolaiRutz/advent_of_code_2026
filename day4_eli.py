@@ -114,3 +114,4 @@ if __name__ == "__main__":
     #   print(total)
     barcode = aoc_input(2026, 4).replace("\n", "")
     print(find_instruction_code_len(barcode))
+    print(barcode[: find_instruction_code_len(barcode) - 1])
